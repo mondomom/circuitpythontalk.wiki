@@ -7,3 +7,9 @@ Welcome to the circuitpythontalk wiki!
   * what resources does it need
   * Adafruit
   * Libraries!!
+## Mu
+ * runs anywhere
+ * comes with Raspberry Pi OS out of the box
+ * super simple
+ * automatically uploads saved code
+ * REPL screen so you can see what's going on
